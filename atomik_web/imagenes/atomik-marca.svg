@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#d9c8ad"/>
+<circle cx="730" cy="95" r="180" fill="#c2a987" opacity=".55"/>
+<circle cx="90" cy="470" r="220" fill="#b69b78" opacity=".35"/>
+<path d="M120 320 C210 295 260 270 330 220 L430 165 Q470 145 495 185 L560 265 Q615 300 720 310 L790 330 Q830 345 820 390 Q810 425 760 425 L190 425 Q125 420 105 380 Q85 345 120 320Z" fill="#f6f0e7" stroke="#3a2b20" stroke-width="13"/>
+<path d="M330 220 L410 280 L525 286 M375 190 L455 265 M420 174 L495 252" fill="none" stroke="#8b7156" stroke-width="13" stroke-linecap="round"/>
+<path d="M112 375 Q390 415 812 378" fill="none" stroke="#3a2b20" stroke-width="13"/>
+<text x="450" y="95" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="64" letter-spacing="12" fill="#3a2b20">ATOMIK</text>
+<text x="450" y="145" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" letter-spacing="7" fill="#5d4935">DISEÑADO PARA MOVERSE</text>
+</svg>
